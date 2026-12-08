@@ -24,6 +24,9 @@ The application successfully performs:
 - Updating student details.
 - Deleting student records.
 
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2d50a7a-404c-4da4-adbd-b8e49908685a" />
+
+
 ## RESULT
 A Django-based CRUD web application was successfully developed to perform Create, Read, Update and Delete operations on student records using SQLite as the backend database.
 
